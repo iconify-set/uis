@@ -1,0 +1,29 @@
+{
+    "prefix": "uis",
+    "name": "Unicons Solid",
+    "total": 190,
+    "version": "4.2.0",
+    "author": {
+        "name": "Iconscout",
+        "url": "https://github.com/Iconscout/unicons"
+    },
+    "license": {
+        "title": "Apache 2.0",
+        "spdx": "Apache-2.0",
+        "url": "https://github.com/Iconscout/unicons/blob/master/LICENSE"
+    },
+    "samples": [
+        "analysis",
+        "user-md",
+        "bookmark",
+        "window-grid",
+        "check",
+        "clock-nine"
+    ],
+    "height": 24,
+    "category": "UI 24px",
+    "tags": [
+        "Has Padding"
+    ],
+    "palette": false
+}
